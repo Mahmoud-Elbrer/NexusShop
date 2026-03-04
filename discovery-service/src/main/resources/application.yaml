@@ -1,3 +1,18 @@
 spring:
   application:
-    name: discovery-service
+    name: DISCOVERY-SERVICE
+
+server:
+  port: 8761
+
+
+eureka:
+  instance:
+    hostname: localhost
+
+  client:
+    allow-redirects: false
+    register-with-eureka: false
+    fetch-registry: false
+    serviceUrl:
+      defaultZone: ${EUREKA_URI:http://localhost:8761/eureka}
